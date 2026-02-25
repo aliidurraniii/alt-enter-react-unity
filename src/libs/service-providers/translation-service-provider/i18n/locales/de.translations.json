@@ -1,0 +1,279 @@
+{
+  "greeting": "Hallo",
+  "language": "Lan",
+
+  "authentication": {
+    "title": "AIDA",
+    "loginTab": "Anmelden",
+    "signupTab": "Registrieren",
+    "login": {
+      "email": {
+        "label": "E-Mail",
+        "placeholder": "Emil Frey E-Mail"
+      },
+      "password": {
+        "label": "Passwort",
+        "placeholder": "Passwort",
+        "show": "Anzeigen",
+        "hide": "Verbergen"
+      },
+      "rememberMe": "Angemeldet bleiben",
+      "forgotPassword": "Passwort vergessen?",
+      "submit": "Anmelden",
+      "success": {
+        "title": "Erfolg",
+        "message": "Erfolgreich angemeldet!"
+      },
+      "errors": {
+        "emailRequired": "Bitte geben Sie Ihre E-Mail ein.",
+        "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+        "passwordRequired": "Bitte geben Sie Ihr Passwort ein.",
+        "passwordMin": "Das Passwort muss mindestens {{min}} Zeichen haben.",
+        "invalidCredentials": "Ungültige E-Mail oder Passwort. Bitte versuchen Sie es erneut."
+      }
+    },
+    "signup": {
+      "email": {
+        "label": "E-Mail",
+        "placeholder": "Emil Frey E-Mail"
+      },
+      "password": {
+        "label": "Passwort",
+        "placeholder": "Passwort",
+        "show": "Anzeigen",
+        "hide": "Verbergen"
+      },
+      "confirmPassword": {
+        "label": "Passwort bestätigen",
+        "placeholder": "Passwort bestätigen",
+        "show": "Anzeigen",
+        "hide": "Verbergen"
+      },
+      "submit": "Registrieren",
+      "errors": {
+        "emailRequired": "E-Mail eingeben.",
+        "emailInvalid": "Gültige E-Mail-Adresse eingeben.",
+        "passwordRequired": "Passwort eingeben.",
+        "passwordMin": "Passwort muss mindestens {{min}} Zeichen haben.",
+        "passwordMax": "Maximal {{max}} Zeichen",
+        "confirmPasswordRequired": "Passwort bestätigen.",
+        "passwordsMismatch": "Passwörter stimmen nicht überein.",
+        "passwordComplexity": "Muss Groß-, Kleinbuchstaben, Zahl und Sonderzeichen enthalten"
+      }
+    }
+  },
+
+  "dialog": {
+    "title": "Wie möchten Sie starten?",
+    "newProject": {
+      "title": "Neues Projekt erstellen",
+      "createBtn": "Projekt erstellen",
+      "success": "Neues Projekt wurde erfolgreich erstellt",
+      "error": "Projekt konnte nicht erstellt werden"
+    },
+    "editProject": {
+      "title": "Projektdetails",
+      "saveBtn": "Speichern",
+      "success": "Projekt erfolgreich aktualisiert",
+      "error": "Fehler beim Aktualisieren des Projekts"
+    },
+
+    "projectForm": {
+      "name": {
+        "title": "Projektname*",
+        "placeholder": "Projektname eingeben",
+        "required": "Projektname ist erforderlich"
+      },
+      "details": {
+        "title": "Projektbescheibung",
+        "placeholder": "Kurze Beschreibung des Projekts"
+      },
+      "prompt": {
+        "title": "Zusätzlicher Prompt, der immer automatisch verwendet wird",
+        "placeholder": "Kurze Beschreibung des Prompts"
+      },
+      "cancelBtn": "Abbrechen"
+    },
+    "deleteProject": {
+      "title": "Projekt löschen",
+      "message": "Willst du dieses Projekt wirklich löschen?",
+      "cancelBtn": "Abbrechen",
+      "deleteBtn": "Ja, löschen"
+    },
+    "deleteChat": {
+      "title": "Chat löschen",
+      "message": "Möchtest du diesen Chat wirklich löschen?",
+      "cancelBtn": "Abbrechen",
+      "deleteBtn": "Ja, löschen"
+    },
+    "updates": {
+      "title": "Updates",
+      "date": "22.Okt 2025",
+      "message": "Text hier",
+      "closeBtn": "Schließen"
+    },
+    "contact": {
+      "title": "Kontakt",
+      "subject": {
+        "title": "Betreff*:",
+        "placeholder": "Betreff eingeben",
+        "required": "Betreff ist erforderlich"
+      },
+      "message": {
+        "title": "Nachricht*:",
+        "placeholder": "Kurze Beschreibung",
+        "required": "Nachricht ist erforderlich"
+      },
+      "success": "Nachricht erfolgreich gesendet",
+      "error": "Nachricht konnte nicht gesendet werden",
+      "cancelBtn": "Abbrechen",
+      "sendBtn": "Nachricht senden"
+    }
+  },
+
+  "navbar": {
+    "newRequest": "Neuer Chat",
+    "chats": "Chat-Verlauf",
+    "data": "Datenvisualisierung",
+    "logout": "Abmelden",
+    "settings": "Einstellungen",
+    "selectDataSources": "Datenquellen wählen",
+    "popover": {
+      "new": "Neueste zuerst",
+      "old": "Älteste zuerst",
+      "scheduleDelete": "Chat nicht speichern",
+      "delete": "Chat löschen",
+      "deleting": "Löschen...",
+      "chatToaster": {
+        "deleteSuccess": "Chat erfolgreich gelöscht",
+        "deleteError": "Chat konnte nicht gelöscht werden",
+        "scheduleDeleteSuccess": "Dieser Chat wird nach 24 Stunden gelöscht",
+        "scheduleDeleteError": "Chat konnte nicht zum Löschen geplant werden"
+      },
+      "ProjectToaster": {
+        "deleteSuccess": "Dein Projekt wurde erfolgreich gelöscht",
+        "deleteError": "Projekt konnte nicht gelöscht werden"
+      },
+      "link": "Zurücksetzen",
+      "project": {
+        "delete": "Projekt löschen",
+        "edit": "Projekt bearbeiten",
+        "view": "Projektdetails ansehen"
+      }
+    }
+  },
+
+  "newChat": {
+    "header": {
+      "title": "Wie kann ich Ihnen heute helfen?",
+      "subtitle": "Neue Unterhaltung starten"
+    },
+    "form": {
+      "placeholder": "Geben Sie hier Ihre Nachricht ein...",
+      "errors": {
+        "required": "Bitte geben Sie eine Nachricht ein",
+        "min": "Nachricht muss mindestens {{min}} Zeichen haben"
+      }
+    },
+    "suggestions": {
+      "tutorial": {
+        "title": "Tutorial",
+        "description": "Wie kann ich AIDA verwenden?"
+      },
+      "updates": {
+        "title": "Updates",
+        "description": "Was ist neu bei AIDA?"
+      },
+      "contact": {
+        "title": "Hilfe",
+        "description": "Ich brauche technische oder nicht-technische Hilfe mit AIDA."
+      }
+    }
+  },
+
+  "landing": {
+    "branding": {
+      "companyName": "Emil Frey",
+      "title": "AIDA",
+      "subtitle": "Ihre Dokumente. Ihr Wissen. Ihre KI."
+    },
+    "infoBoxes": {
+      "tutorial": {
+        "title": "Tutorial",
+        "description": "Wie kann ich AIDA verwenden?"
+      },
+      "updates": {
+        "title": "Updates",
+        "description": "Was ist neu bei AIDA?"
+      },
+      "help": {
+        "title": "Hilfe",
+        "description": "Ich brauche technische oder nicht-technische Hilfe mit AIDA."
+      }
+    },
+    "search": {
+      "placeholder": "Beschreiben Sie, wonach Sie suchen.",
+      "send": "Senden"
+    }
+  },
+
+  "chat": {
+    "preForm": {
+      "info": "Bitte füllen Sie die folgenden Informationen aus, bevor Sie den Chat starten.",
+      "categoryLabel": "Kategorie auswählen",
+      "categoryPlaceholder": "Kategorie wählen...",
+      "subcategoryLabel": "Unterkategorie auswählen",
+      "subcategoryPlaceholder": "Unterkategorie wählen...",
+      "back": "Zurück",
+      "reset": "Zurücksetzen",
+      "startChat": "Chat starten",
+      "categories": {
+        "general": "Allgemeine Anfrage",
+        "technical": "Technische Frage",
+        "contract": "Vertrag & Laufnummer"
+      },
+      "subcategories": {
+        "general_other": "Sonstiges",
+        "technical_portal": "Portal / Login",
+        "technical_chatbot": "Chatbot",
+        "contract_laufno": "Laufnummer"
+      }
+    },
+    "search": {
+      "placeholder": "In diesem Chat suchen",
+      "popover": {
+        "delete": "Chat löschen",
+        "save": "Chat speichern"
+      }
+    },
+    "input": {
+      "placeholder": "Beschreiben Sie, wonach Sie suchen."
+    },
+    "noChatSelected": {
+      "title": "Willkommen bei AIDA",
+      "subtitle": "Starten Sie eine neue Unterhaltung oder wählen Sie einen bestehenden Chat aus der Sidebar aus.",
+      "createButton": "Neuen Chat erstellen",
+      "hint": "Oder wählen Sie einen Chat aus der Sidebar aus, um fortzufahren."
+    }
+  },
+
+  "sidebar": {
+    "newProject": "Neues Projekt",
+    "projects": "Projekte",
+    "dataVisualization": "Datenvisualisierung",
+    "settings": "Einstellungen",
+    "logout": "Abmelden",
+    "searchChats": "Chats durchsuchen",
+    "selectDataSources": "Datenquellen wählen",
+    "allDataSources": "Alle Datenquellen",
+    "salesData": "Verkaufsdaten",
+    "inventoryData": "Bestandsdaten",
+    "chats": "Chats",
+    "newChat": "Neuer Chat",
+    "loading": "Laden...",
+    "loadingMore": "Mehr laden..."
+  },
+
+  "success": "Erfolg",
+  "error": "Fehler"
+}

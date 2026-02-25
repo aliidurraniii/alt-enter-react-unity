@@ -1,0 +1,1 @@
+export { GameArcadeHeader } from './GameArcadeHeader';

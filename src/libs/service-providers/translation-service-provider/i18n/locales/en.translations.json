@@ -1,0 +1,273 @@
+{
+  "authentication": {
+    "title": "AIDA",
+    "loginTab": "Login",
+    "signupTab": "Sign Up",
+    "login": {
+      "email": {
+        "label": "Email",
+        "placeholder": "Emil Frey Email"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Password",
+        "show": "Show",
+        "hide": "Hide"
+      },
+      "rememberMe": "Remember Me",
+      "forgotPassword": "Forgot Password?",
+      "submit": "Log in",
+      "success": {
+        "title": "Success",
+        "message": "Logged in successfully!"
+      },
+      "errors": {
+        "emailRequired": "Please enter your email.",
+        "emailInvalid": "Please enter a valid email address.",
+        "passwordRequired": "Please enter your password.",
+        "passwordMin": "Password must be at least {{min}} characters.",
+        "invalidCredentials": "Invalid email or password. Please try again."
+      }
+    },
+    "signup": {
+      "email": {
+        "label": "Email",
+        "placeholder": "Emil Frey Email"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Password",
+        "show": "Show",
+        "hide": "Hide"
+      },
+      "confirmPassword": {
+        "label": "Confirm Password",
+        "placeholder": "Confirm Password",
+        "show": "Show",
+        "hide": "Hide"
+      },
+      "submit": "Sign up",
+      "errors": {
+        "emailRequired": "Enter your email.",
+        "emailInvalid": "Enter a valid email address.",
+        "passwordRequired": "Enter your password.",
+        "passwordMin": "Password must be at least {{min}} characters.",
+        "passwordMax": "Must be at most {{max}} characters",
+        "confirmPasswordRequired": "Confirm your password.",
+        "passwordsMismatch": "Passwords do not match.",
+        "passwordComplexity": "Must include uppercase, lowercase, number, and special character"
+      }
+    }
+  },
+
+  "dialog": {
+    "newProject": {
+      "title": "Create new project",
+      "createBtn": "Create project",
+      "success": "New project successfully created",
+      "error": "Failed to create project"
+    },
+    "editProject": {
+      "title": "Project details",
+      "saveBtn": "Save",
+      "success": "Project updated successfully",
+      "error": "Failed to update project"
+    },
+    "projectForm": {
+      "name": {
+        "title": "Project name*",
+        "placeholder": "Enter project name",
+        "required": "Project name is required"
+      },
+      "details": {
+        "title": "Project description",
+        "placeholder": "Brief description of the project"
+      },
+      "prompt": {
+        "title": "Additional prompt that is always used automatically",
+        "placeholder": "Brief description of the prompt"
+      },
+      "cancelBtn": "Cancel"
+    },
+
+    "deleteProject": {
+      "title": "Delete project",
+      "message": "Do you really want to delete this project?",
+      "cancelBtn": "Cancel",
+      "deleteBtn": "Yes, delete"
+    },
+    "deleteChat": {
+      "title": "Delete Chat",
+      "message": "Do you really want to delete this chat?",
+      "cancelBtn": "Cancel",
+      "deleteBtn": "Yes, delete"
+    },
+    "updates": {
+      "title": "Updates",
+      "date": "Oct 22, 2025",
+      "message": "Text here",
+      "closeBtn": "Close"
+    },
+    "contact": {
+      "title": "Contact",
+      "subject": {
+        "title": "Subject*:",
+        "placeholder": "Enter subject"
+      },
+      "message": {
+        "title": "Message*:",
+        "placeholder": "Short description"
+      },
+      "prompt": {
+        "title": "Additional prompt that is always used automatically",
+        "placeholder": "Short description of the prompt"
+      },
+      "cancelBtn": "Cancel",
+      "sendBtn": "Send message"
+    }
+  },
+
+  "navbar": {
+    "newRequest": "New Chat",
+    "chats": "Chat History",
+    "data": "Data Visualisation",
+    "logout": "Logout",
+    "settings": "Settings",
+    "selectDataSources": "Select data sources",
+    "popover": {
+      "new": "Newest first",
+      "old": "Oldest first",
+      "unsave": "Don't save chat",
+      "delete": "Delete chat",
+      "deleting": "Deleting...",
+      "chatToaster": {
+        "deleteSuccess": "Chat deleted successfully",
+        "deleteError": "Failed to delete chat"
+      },
+      "ProjectToaster": {
+        "deleteSuccess": "Project deleted successfully",
+        "deleteError": "Failed to delete project"
+      },
+      "link": "Reset",
+      "project": {
+        "delete": "Delete project",
+        "edit": "Edit project",
+        "view": "View project details"
+      }
+    }
+  },
+
+  "newChat": {
+    "header": {
+      "title": "How can I help you today?",
+      "subtitle": "Start a new conversation"
+    },
+    "form": {
+      "placeholder": "Type your message here...",
+      "errors": {
+        "required": "Please enter a message",
+        "min": "Message must be at least {{min}} characters"
+      }
+    },
+    "suggestions": {
+      "tutorial": {
+        "title": "Tutorial",
+        "description": "How can I use AIDA?"
+      },
+      "updates": {
+        "title": "Updates",
+        "description": "What's new with AIDA?"
+      },
+      "contact": {
+        "title": "Help",
+        "description": "I need technical or non-technical help with AIDA."
+      }
+    }
+  },
+
+  "landing": {
+    "branding": {
+      "companyName": "Emil Frey",
+      "title": "AIDA",
+      "subtitle": "Your Documents. Your Knowledge. Your AI."
+    },
+    "infoBoxes": {
+      "tutorial": {
+        "title": "Tutorial",
+        "description": "How can I use AIDA?"
+      },
+      "updates": {
+        "title": "Updates",
+        "description": "What's new with AIDA?"
+      },
+      "help": {
+        "title": "Help",
+        "description": "I need technical or non-technical help with AIDA."
+      }
+    },
+    "search": {
+      "placeholder": "Describe what you are looking for.",
+      "send": "Send"
+    }
+  },
+
+  "chat": {
+    "preForm": {
+      "info": "Please fill in the following information before starting the chat.",
+      "categoryLabel": "Select category",
+      "categoryPlaceholder": "Choose category...",
+      "subcategoryLabel": "Select subcategory",
+      "subcategoryPlaceholder": "Choose subcategory...",
+      "back": "Back",
+      "reset": "Reset",
+      "startChat": "Start chat",
+      "categories": {
+        "general": "General inquiry",
+        "technical": "Technical question",
+        "contract": "Contract & Laufnummer"
+      },
+      "subcategories": {
+        "general_other": "Other",
+        "technical_portal": "Portal / Login",
+        "technical_chatbot": "Chatbot",
+        "contract_laufno": "Laufnummer"
+      }
+    },
+    "search": {
+      "placeholder": "Search in this chat",
+      "popover": {
+        "delete": "Delete chat",
+        "save": "Save chat"
+      }
+    },
+    "input": {
+      "placeholder": "Describe what you are looking for."
+    },
+    "noChatSelected": {
+      "title": "Welcome to AIDA",
+      "subtitle": "Start a new conversation or select an existing chat from the sidebar.",
+      "createButton": "Create new chat",
+      "hint": "Or select a chat from the sidebar to continue."
+    }
+  },
+
+  "sidebar": {
+    "newProject": "New Project",
+    "projects": "PROJECTS",
+    "dataVisualization": "Data Visualisation",
+    "settings": "Settings",
+    "logout": "Logout",
+    "searchChats": "Search chats",
+    "selectDataSources": "Select data sources",
+    "allDataSources": "All data sources",
+    "salesData": "Sales data",
+    "inventoryData": "Inventory data",
+    "chats": "Chats",
+    "newChat": "New Chat",
+    "loading": "Loading...",
+    "loadingMore": "Loading more..."
+  },
+
+  "success": "Success",
+  "error": "Error"
+}
